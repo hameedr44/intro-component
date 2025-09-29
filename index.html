@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Page</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: hsl(0, 100%, 74%);
+      background-image: url('bg-intro-desktop.png'); /* Put your background image */
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .content {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .content h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .form-container {
+      flex: 1;
+      max-width: 400px;
+    }
+
+    .offer {
+      background: hsl(248, 32%, 49%);
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .form-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .form-box input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .form-box input:focus {
+      border-color: hsl(248, 32%, 49%);
+      outline: none;
+    }
+
+    .form-box button {
+      width: 100%;
+      background: hsl(154, 59%, 51%);
+      border: none;
+      color: #fff;
+      padding: 14px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .form-box button:hover {
+      background: hsl(154, 59%, 41%);
+    }
+
+    .form-box p {
+      font-size: 0.75rem;
+      text-align: center;
+      margin-top: 10px;
+      color: #888;
+    }
+
+    .form-box p span {
+      color: hsl(0, 100%, 74%);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .content {
+        margin-bottom: 20px;
+      }
+
+      body {
+        background-image: url('bg-intro-mobile.png'); /* Mobile background */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Left Section -->
+    <div class="content">
+      <h1>Learn to code by watching others</h1>
+      <p>
+        See how experienced developers solve problems in real-time.
+        Watching scripted tutorials is great, but understanding how
+        developers think is invaluable.
+      </p>
+    </div>
+
+    <!-- Right Section -->
+    <div class="form-container">
+      <div class="offer">
+        <strong>Try it free 7 days</strong> then $20/mo. thereafter
+      </div>
+      <div class="form-box">
+        <form id="signupForm">
+          <input type="text" placeholder="First Name" required>
+          <input type="text" placeholder="Last Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <input type="password" placeholder="Password" required>
+          <button type="submit">CLAIM YOUR FREE TRIAL</button>
+          <p>
+            By clicking the button, you are agreeing to our
+            <span>Terms and Services</span>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Simple form validation alert
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("✅ Form submitted successfully!");
+    });
+  </script>
+
+</body>
+</html>
